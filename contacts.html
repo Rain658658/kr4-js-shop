@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контактная информация учебного интернет-магазина.">
+  <title>Контакты — Учебный интернет-магазин</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="site-header__brand">
+        <img class="site-header-logo-img"
+            src="images/СимфонияРазрушения.png"
+            alt="" width="40" height="40">
+        <a class="site-header__logo" href="index.html">Магазин «Симфония разрушения»</a>
+      </div>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span aria-hidden="true">☰</span>
+        <span>Меню</span>
+      </label>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="index.html">Главная</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="catalog.html">Каталог</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link site-nav__link--active" href="contacts.html">Контакты</a>
+          </li>
+          <li class="site-nav__item">
+            <a class="site-nav__link" href="index.html#popular">Популярные товары</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a class="breadcrumbs__link" href="index.html">Главная</a>
+      <span class="breadcrumbs__current">Контакты</span>
+    </nav>
+
+    <section class="section">
+      <h1>Контакты</h1>
+      <p>Контактная информация учебного интернет-магазина.</p>
+
+      <ul>
+        <li>Телефон: <a href="tel:+79000000000">+7 (900) 000-00-00</a></li>
+        <li>E-mail: <a href="mailto:info@example.com">info@example.com</a></li>
+        <li>Адрес: г. Москва, учебный проект</li>
+      </ul>
+    </section>
+
+    <section class="section" id="feedback">
+      <h2>Обратная связь</h2>
+
+      <form class="order-form" action="#" method="post">
+        <div class="form-field">
+          <label for="contact-name">Имя</label>
+          <input id="contact-name" name="name" type="text"
+                 autocomplete="name" required minlength="2">
+        </div>
+
+        <div class="form-field">
+          <label for="contact-email">E-mail</label>
+          <input id="contact-email" name="email" type="email"
+                 autocomplete="email" required>
+        </div>
+
+        <div class="form-field">
+          <label for="contact-phone">Телефон</label>
+          <input id="contact-phone" name="phone" type="tel"
+                 inputmode="tel" autocomplete="tel">
+        </div>
+
+        <div class="form-field form-field--full">
+          <label for="contact-message">Сообщение</label>
+          <textarea id="contact-message" name="message" rows="4" required></textarea>
+        </div>
+
+        <div class="form-field form-field--checkbox">
+          <label>
+            <input id="contact-agree" name="agreement" type="checkbox" required>
+            Я согласен на обработку данных
+          </label>
+        </div>
+
+        <div class="form-actions">
+          <button class="button button--primary" type="submit">Отправить</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Учебный проект. Все права защищены.</p>
+    <p>Дисциплина: Фронтенд и бэкенд разработка</p>
+  </footer>
+</body>
+</html>

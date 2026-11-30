@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Оформление заявки на покупку в учебном интернет-магазине.">
+  <title>Оформление заявки — Учебный интернет-магазин</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+        <div class="site-header__brand">
+        <img class="site-header-logo-img"
+            src="images/СимфонияРазрушения.png"
+            alt="" width="40" height="40">
+        <a class="site-header__logo" href="index.html">Магазин «Симфония разрушения»</a>
+        </div>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+        <label for="nav-toggle" class="nav-toggle-label">
+        <span aria-hidden="true">☰</span>
+        <span>Меню</span>
+        </label>
+
+        <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+            <li class="site-nav__item">
+            <a class="site-nav__link" href="index.html">Главная</a>
+            </li>
+            <li class="site-nav__item">
+            <a class="site-nav__link" href="catalog.html">Каталог</a>
+            </li>
+            <li class="site-nav__item">
+            <a class="site-nav__link" href="contacts.html">Контакты</a>
+            </li>
+            <li class="site-nav__item">
+            <a class="site-nav__link" href="index.html#popular">Популярные товары</a>
+            </li>
+        </ul>
+        </nav>
+    </div>
+    </header>
+
+  <main id="main-content">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a class="breadcrumbs__link" href="index.html">Главная</a>
+      <a class="breadcrumbs__link" href="catalog.html">Каталог</a>
+      <span class="breadcrumbs__current">Заявка</span>
+    </nav>
+
+    <section class="section">
+      <h1>Оформление заявки</h1>
+
+      <form class="order-form" id="order-form" action="#" method="post" novalidate>
+        <div class="form-field">
+          <label for="order-name-page">Имя</label>
+          <input id="order-name-page" name="name" type="text"
+                 placeholder="Введите ваше имя" minlength="2"
+                 autocomplete="given-name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="order-email-page">E-mail</label>
+          <input id="order-email-page" name="email" type="email"
+                 placeholder="example@mail.ru" autocomplete="email" required>
+        </div>
+
+        <div class="form-field">
+          <label for="order-phone-page">Телефон</label>
+          <input id="order-phone-page" name="phone" type="tel"
+                 inputmode="tel" placeholder="+7 (900) 000-00-00"
+                 autocomplete="tel" required>
+          <small>Формат: +7 (900) 000-00-00</small>
+        </div>
+
+        <div class="form-field">
+          <label for="order-date-page">Дата связи</label>
+          <input id="order-date-page" name="date" type="date">
+        </div>
+
+        <div class="form-field">
+          <label for="order-topic-page">Тема заявки</label>
+          <select id="order-topic-page" name="topic" required>
+            <option value="">Выберите тему</option>
+            <option value="product">Заказ товара</option>
+            <option value="consultation">Консультация</option>
+            <option value="delivery">Доставка</option>
+          </select>
+        </div>
+
+        <div class="form-field form-field--full">
+          <label for="order-comment-page">Комментарий</label>
+          <textarea id="order-comment-page" name="comment" rows="4"
+                    placeholder="Укажите дополнительную информацию"></textarea>
+        </div>
+
+        <div class="form-field form-field--checkbox">
+          <label>
+            <input id="order-agree-page" name="agreement" type="checkbox" required>
+            Я согласен на обработку данных
+          </label>
+        </div>
+
+        <div class="form-actions">
+          <button class="button button--primary" type="submit">Отправить заявку</button>
+          <a class="button button--secondary" href="catalog.html">Вернуться в каталог</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Учебный проект. Все права защищены.</p>
+    <p>Дисциплина: Фронтенд и бэкенд разработка</p>
+  </footer>
+    <dialog class="success-message" id="success-message" hidden>
+        <div class="after-form-actions">
+            <p>
+                Форма успешно отправлена!
+            </p>
+            <a class="button button--secondary" id="close-success-dialog" href="catalog.html">
+                Вернуться в каталог 
+            </a>
+        </div>
+    </dialog>
+</body>
+</html>
