@@ -260,6 +260,14 @@ main > h1 {
   margin-bottom: var(--space-sm);
 }
 
+.found-count {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-xs);
+}
+
 /* ---------- 8. Карточка товара (product.html) ---------- */
 .product-detail {
   display: grid;
