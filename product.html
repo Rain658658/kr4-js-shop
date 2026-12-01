@@ -7,6 +7,7 @@
   <title>Цифровое пианино WENCAI BL-8802 — Учебный интернет-магазин</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
@@ -41,12 +42,17 @@
           <li class="site-nav__item">
             <a class="site-nav__link" href="index.html#popular">Популярные товары</a>
           </li>
+          <li class="site-nav__item">
+            <a href="cart.html" class="site-nav__link cart-link">
+                Корзина <span id="cart-counter" class="cart-counter">0</span>
+            </a>
+          </li>
         </ul>
       </nav>
     </div>
     </header>
 
-  <main id="main-content">
+    <main id="main-content">
     <nav class="breadcrumbs" aria-label="Хлебные крошки">
       <a class="breadcrumbs__link" href="index.html">Главная</a>
       <a class="breadcrumbs__link" href="catalog.html">Каталог</a>
@@ -54,32 +60,10 @@
     </nav>
 
     <section class="section">
-      <h1>Цифровое пианино WENCAI BL-8802</h1>
-
-      <div class="product-detail">
-        <img class="product-detail__image"
-             src="images/Синтезатор.jpg"
-             srcset="images/Синтезатор.jpg 640w"
-             sizes="(max-width: 767px) 100vw, 50vw"
-             alt="Цифровое пианино WENCAI BL-8802 с 88 клавишами"
-             width="640" height="480"
-             loading="lazy"
-             decoding="async">
-
-        <div class="product-detail__info">
-            <div>
-                <p class="product-detail__price">28 990 ₽</p>
-                <p>
-                  WENCAI BL-8802 — цифровое пианино с 88 полноразмерными
-                  взвешенными клавишами. Подходит для обучения и домашних занятий.
-                </p>
-            </div>
-            <a class="button" href="order.html">Заказать</a>
-        </div>
-      </div>
+      <!-- Сюда JS вставит картинку и описание -->
+      <div id="product-container" class="product-detail"></div>
 
       <h2>Характеристики</h2>
-
       <div class="table-wrapper">
         <table class="product-table">
           <caption>Технические характеристики</caption>
@@ -91,16 +75,12 @@
           </thead>
           <tbody>
             <tr>
-              <td data-label="Параметр">Количество клавиш</td>
-              <td data-label="Значение">88</td>
+              <td data-label="Параметр">Категория</td>
+              <td data-label="Значение" id="product-spec-category">-</td>
             </tr>
             <tr>
-              <td data-label="Параметр">Тип клавиатуры</td>
-              <td data-label="Значение">Полновзвешенная</td>
-            </tr>
-            <tr>
-              <td data-label="Параметр">Полифония</td>
-              <td data-label="Значение">128 голосов</td>
+              <td data-label="Параметр">Артикул</td>
+              <td data-label="Значение" id="product-spec-article">-</td>
             </tr>
             <tr>
               <td data-label="Параметр">Гарантия</td>

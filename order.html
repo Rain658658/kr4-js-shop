@@ -42,6 +42,11 @@
             <li class="site-nav__item">
             <a class="site-nav__link" href="index.html#popular">Популярные товары</a>
             </li>
+            <li class="site-nav__item">
+            <a href="cart.html" class="site-nav__link cart-link">
+                Корзина <span id="cart-counter" class="cart-counter">0</span>
+            </a>
+        </li>
         </ul>
         </nav>
     </div>
@@ -57,18 +62,20 @@
     <section class="section">
       <h1>Оформление заявки</h1>
 
-      <form class="order-form" id="order-form" action="#" method="post" novalidate>
+            <form class="order-form" id="order-form" action="#" method="post" novalidate>
         <div class="form-field">
           <label for="order-name-page">Имя</label>
           <input id="order-name-page" name="name" type="text"
                  placeholder="Введите ваше имя" minlength="2"
                  autocomplete="given-name" required>
+          <span class="error-message" id="error-order-name-page"></span>
         </div>
 
         <div class="form-field">
           <label for="order-email-page">E-mail</label>
           <input id="order-email-page" name="email" type="email"
                  placeholder="example@mail.ru" autocomplete="email" required>
+          <span class="error-message" id="error-order-email-page"></span>
         </div>
 
         <div class="form-field">
@@ -76,6 +83,7 @@
           <input id="order-phone-page" name="phone" type="tel"
                  inputmode="tel" placeholder="+7 (900) 000-00-00"
                  autocomplete="tel" required>
+          <span class="error-message" id="error-order-phone-page"></span>
           <small>Формат: +7 (900) 000-00-00</small>
         </div>
 
@@ -119,12 +127,12 @@
     <p>&copy; 2026 Учебный проект. Все права защищены.</p>
     <p>Дисциплина: Фронтенд и бэкенд разработка</p>
   </footer>
-    <dialog class="success-message" id="success-message" hidden>
+        <dialog class="success-message" id="success-message">
         <div class="after-form-actions">
             <p>
                 Форма успешно отправлена!
             </p>
-            <a class="button button--secondary" id="close-success-dialog" href="catalog.html">
+            <a href="catalog.html" class="button button--secondary" id="close-success-dialog" type="button">
                 Вернуться в каталог 
             </a>
         </div>

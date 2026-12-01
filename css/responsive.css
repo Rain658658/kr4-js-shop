@@ -459,7 +459,8 @@ main > h1 {
 
   .catalog-filters {
     position: sticky;
-    top: 20px;
+    top: 100px; /* Отодвигаем вниз, чтобы не пряталось под шапкой */
+    z-index: 10; /* Ставим слой ниже, чем у шапки (у неё 1000) */
   }
 
   .order-form {
@@ -534,4 +535,37 @@ main > h1 {
     font-weight: 700;
     color: var(--color-primary-dark);
   }
+}
+
+.catalog-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* Переопределяем grid из общего правила .form-field */
+.catalog-filters .form-field {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-xs);
+  margin-bottom: 0; /* убираем лишний отступ, так как есть gap в контейнере */
+}
+
+/* Делаем подписи обычными блочными элементами над полями */
+.catalog-filters .form-field label {
+  margin-bottom: 0;
+  font-weight: 600;
+  color: var(--color-primary-dark);
+}
+
+/* Поля ввода и селекты растягиваем на 100% ширины сайдбара */
+.catalog-filters .form-field input,
+.catalog-filters .form-field select {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 16px;
 }

@@ -167,6 +167,31 @@ a:focus-visible {
    4. Компоненты страницы
    =============================== */
 
+.cart-link {
+  display: inline-flex !important; /* Чтобы текст и кружок стояли в ряд */
+  align-items: center;
+  gap: 8px; /* Отступ между иконкой и цифрой */
+}
+
+/* Красивая красная плашка для счётчика */
+.cart-counter {
+  background-color: var(--color-danger);
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 20px;
+  padding: 2px 7px;
+  line-height: 1;
+  transition: all 0.3s ease;
+}
+
+/* Инверсия цветов при наведении на всю ссылку */
+.site-nav__link:hover .cart-counter,
+.site-nav__link:focus-visible .cart-counter {
+  background-color: var(--color-white);
+  color: var(--color-primary);
+}
+
 .page-text {
   color: var(--color-black);
 }

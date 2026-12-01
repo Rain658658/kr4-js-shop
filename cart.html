@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корзина — Учебный интернет-магазин</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+  <div class="site-header__inner">
+    <div class="site-header__brand">
+      <img class="site-header-logo-img"
+           src="images/СимфонияРазрушения.png"
+           alt="" width="40" height="40">
+      <a class="site-header__logo" href="index.html">Магазин «Симфония разрушения»</a>
+    </div>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+    <label for="nav-toggle" class="nav-toggle-label">
+      <span aria-hidden="true">☰</span>
+      <span>Меню</span>
+    </label>
+
+    <nav class="site-nav" aria-label="Основная навигация">
+      <ul class="site-nav__list">
+        <li class="site-nav__item">
+          <a class="site-nav__link" href="index.html">Главная</a>
+        </li>
+        <li class="site-nav__item">
+          <a class="site-nav__link" href="catalog.html">Каталог</a>
+        </li>
+        <li class="site-nav__item">
+          <a class="site-nav__link" href="contacts.html">Контакты</a>
+        </li>
+        <li class="site-nav__item">
+          <a class="site-nav__link" href="index.html#popular">Популярные товары</a>
+        </li>
+        <li class="site-nav__item">
+            <a href="cart.html" class="site-nav__link cart-link">
+                Корзина <span id="cart-counter" class="cart-counter">0</span>
+            </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main id="main-content">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a class="breadcrumbs__link" href="index.html">Главная</a>
+      <span class="breadcrumbs__current">Корзина</span>
+    </nav>
+
+    <section class="section">
+      <h1>Ваша корзина</h1>
+      
+      <ul id="cart-list" class="products-grid" aria-label="Товары в корзине"></ul>
+      
+      <div id="cart-summary" style="margin-top: 20px; display: none;">
+        <h2>Итого: <span id="cart-total">0</span> руб.</h2>
+        <a href="order.html" class="button button--primary" style="margin-top: 10px; display: inline-block;">Оформить заказ</a>
+      </div>
+      
+      <p id="cart-empty" style="display: none;">Ваша корзина пуста. <a href="catalog.html">Перейти в каталог</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Учебный проект. Все права защищены.</p>
+    <p>Дисциплина: Фронтенд и бэкенд разработка</p>
+  </footer>
+</body>
+</html>
